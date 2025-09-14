@@ -1,3 +1,5 @@
+package task1;
+
 public class Pizza {
     private final String size;
     private final boolean cheese;
@@ -24,7 +26,7 @@ public class Pizza {
 
     @Override
     public String toString() {
-        return "Pizza {" +
+        return "task1.Pizza {" +
                 "size='" + size + '\'' +
                 ", cheese=" + cheese +
                 ", pepperoni=" + pepperoni +
